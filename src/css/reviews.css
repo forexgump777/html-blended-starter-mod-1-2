@@ -1,1 +1,66 @@
 /* Сюди додавай стилі частинки Reviews */
+.reviews {
+    font-family: "Inter", sans-serif;
+    letter-spacing: -0.02em;
+    text-align: center;
+    background-color: #0e1823;
+    padding: 75px 0px 75px 0px;
+}
+
+.reviews-title {
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 1;
+    color: #fbfbfb;
+    margin: 0px 0px 0px 0px;
+}
+
+.reviews-title-line {
+    display: block;
+}
+
+.reviews-description {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.28571;
+    margin: 25px 0px 0px 0px;
+    letter-spacing: -0.02em;
+    color: #b4b7ba;
+}
+
+.reviews-list {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    justify-content: center;
+    margin: 75px 0px 0px 0px;
+}
+
+.reviews-item {
+    background-color: #fbfbfb;
+    border-radius: 24px;
+    padding: 32px 28px;
+    width: 376px;
+    height: 282px;
+}
+
+.reviews-image {
+    border-radius: 72px;
+    padding: 12px;
+    width: 56px;
+    height: 56px;
+}
+
+.reviews-name {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.1;
+    color: #040306;
+}
+
+.reviews-text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #989899;
+}
